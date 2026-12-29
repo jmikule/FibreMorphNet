@@ -1,0 +1,15 @@
+Citing FibreMorphNet
+
+If you use FibreMorphNet to assess fibre morphology in your research, please
+cite the published article:
+
+J. Mikule, E. Chudobova, J. P. Perez Aguilera, S. Y. Ceyhan, D. Lukas,
+P. Marton, FibreMorphNet: automated measurement of nanofibre diameter
+and orientation in SEM images, Polymer Testing (2026), 109491.
+https://doi.org/10.1016/j.polymertesting.2026.109491
+
+For reuse of the research data, please also cite the companion dataset:
+
+J. Mikule, E. Chudobová, J. P. Pérez Aguilera, S. Y. Ceyhan, D. Lukáš
+and P. Márton (2026), FibreMorphNet companion dataset.
+https://doi.org/10.48700/ymtft-h9x88

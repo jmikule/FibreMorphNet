@@ -1,0 +1,7 @@
+include CITATION.txt
+include docs/installation.md
+include docs/GUI.md
+recursive-include docs/images *.png
+include docs/CUDA.md
+include requirements.txt
+include constraints-linux-x86_64-py312-cpu.txt

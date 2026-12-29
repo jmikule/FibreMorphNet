@@ -1,0 +1,25 @@
+{
+  "training_systems": 2500,
+  "training_parents": 35,
+  "environment": {
+    "numpy": "2.0.2",
+    "scipy": "1.15.2",
+    "sklearn": "1.6.1",
+    "pandas": "3.0.1",
+    "joblib": "1.4.2"
+  },
+  "environment_drift_from_original": {},
+  "fit_diagnostics": {
+    "G1": {
+      "converged": true,
+      "iterations": 6,
+      "objective": 0.4546234602389502,
+      "max_gradient_abs": 2.3137670351935925e-08,
+      "diameter_coef": 30,
+      "train_target_shape_MAE": 0.07742660432342695
+    }
+  },
+  "source": "native_development_samples",
+  "fit_source_sha256": "4221c4a7dd7e8d68fbe3ae4cd42b39f7706ccc7644961c195c2613044b4b85b1",
+  "recalibrated_npz_sha256": "16f3fa5e2e873ad5763b465c3614da03bf9a1e7c490b58a86260580139205cd2"
+}

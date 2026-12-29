@@ -1,0 +1,22 @@
+FibreMorphNet research data — CC BY 4.0
+
+The original SEM images, synthetic images, annotations, measurements and
+example analysis outputs contributed by the FibreMorphNet team and included
+in this archive are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+For attribution, cite the FibreMorphNet companion dataset by J. Mikule,
+E. Chudobová, J. P. Pérez Aguilera, S. Y. Ceyhan, D. Lukáš and P. Márton
+(2026).
+https://doi.org/10.48700/ymtft-h9x88
+
+If you use FibreMorphNet to assess fibre morphology in your research, please
+also cite the published article:
+
+J. Mikule, E. Chudobova, J. P. Perez Aguilera, S. Y. Ceyhan, D. Lukas,
+P. Marton, FibreMorphNet: automated measurement of nanofibre diameter
+and orientation in SEM images, Polymer Testing (2026), 109491.
+https://doi.org/10.1016/j.polymertesting.2026.109491
+
+Third-party material retains its accompanying notices and licence terms.

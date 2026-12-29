@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fibremorphnet"
+dynamic = ["version"]
+description = "Desktop inference for measuring fibre diameter and orientation in SEM images"
+readme = "README.md"
+requires-python = ">=3.11,<3.16"
+license = "BSD-3-Clause AND CC-BY-4.0"
+license-files = ["LICENSE.txt", "DATA_LICENSE.txt", "LICENSE_WEIGHTS.txt"]
+keywords = ["SEM", "nanofibres", "fibre diameter", "orientation", "materials science"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "torch>=2.10,<2.16",
+    "torchvision>=0.25,<0.30",
+    "segmentation-models-pytorch==0.5.0",
+    "timm==1.0.15; python_version < '3.12'",
+    "timm==1.0.32; python_version >= '3.12'",
+    "huggingface-hub==0.30.2",
+    "safetensors==0.5.3",
+    "numpy>=1.26,<3",
+    "opencv-python-headless>=4.9,<5",
+    "matplotlib>=3.8,<4",
+    "pandas>=2.3.3,<4; python_version < '3.15'",
+    "pandas>=3,<4; python_version >= '3.15'",
+    "scipy>=1.15.2,<2",
+    "tqdm>=4.66,<5",
+    "Pillow>=10",
+    "PyQt6>=6.5,<7",
+]
+
+[project.gui-scripts]
+fibremorphnet = "fibremorphnet:launch_gui"
+
+[project.urls]
+Repository = "https://github.com/jmikule/FibreMorphNet"
+"Research article" = "https://doi.org/10.1016/j.polymertesting.2026.109491"
+"Companion dataset" = "https://doi.org/10.48700/ymtft-h9x88"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.dynamic]
+version = {attr = "fibremorphnet.__version__"}
+
+[tool.setuptools.package-data]
+fibremorphnet = [
+    "CITATION.txt",
+    "FibreMorphNet_v1.pt",
+    "measurabilityBiasCorrectionGAM.npz",
+    "GAM_calibration_manifest.json",
+    "example/1.tif",
+    "qt_icons/*.svg",
+    "FibreMorphNet.ico",
+    "FibreMorphNet_256.png",
+]

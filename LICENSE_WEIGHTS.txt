@@ -1,0 +1,106 @@
+FibreMorphNet v1.1 model weights
+=================================
+
+Checkpoint: FibreMorphNet_v1.pt
+Training version: FibreMorphNet34_v45
+SHA-256: fe530a3682f5496cd559e1bfd28c2efa7bbad39ba63b547e26c18c5a9403c29a
+
+Source and attribution
+----------------------
+
+FibreMorphNet companion dataset by J. Mikule, E. Chudobová,
+J. P. Pérez Aguilera, S. Y. Ceyhan, D. Lukáš and P. Márton (2026).
+https://doi.org/10.48700/ymtft-h9x88
+
+The FibreMorphNet team's original contributions to this checkpoint are
+licensed under the BSD 3-Clause License (BSD-3-Clause). The full terms
+and copyright notice are reproduced below. Third-party material retains
+its original rights and applicable licence terms.
+
+If you use FibreMorphNet to assess fibre morphology in your research, please
+cite the published article:
+
+J. Mikule, E. Chudobova, J. P. Perez Aguilera, S. Y. Ceyhan, D. Lukas,
+P. Marton, FibreMorphNet: automated measurement of nanofibre diameter
+and orientation in SEM images, Polymer Testing (2026), 109491.
+https://doi.org/10.1016/j.polymertesting.2026.109491
+
+FibreMorphNet model weights — BSD-3-Clause
+-----------------------------------------
+
+BSD 3-Clause License
+
+Copyright (c) 2026 Technical University of Liberec
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Model provenance and upstream notice
+------------------------------------
+
+FibreMorphNet was fine-tuned for SEM image inference from a U-Net model
+whose ResNet-34 encoder was initialised with TorchVision ImageNet-1K
+weights through segmentation_models_pytorch.
+
+SMP encoder:
+https://huggingface.co/smp-hub/resnet34.imagenet
+
+Original TorchVision checkpoint:
+https://download.pytorch.org/models/resnet34-333f7ec4.pth
+
+The timm distribution of the original TorchVision ResNet-34 weights lists
+BSD-3-Clause:
+https://huggingface.co/timm/resnet34.tv_in1k
+
+The TorchVision copyright and BSD-3-Clause notice are reproduced below.
+https://github.com/pytorch/vision/blob/main/LICENSE
+
+BSD 3-Clause License
+
+Copyright (c) Soumith Chintala 2016,
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
